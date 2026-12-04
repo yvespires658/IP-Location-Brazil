@@ -4,8 +4,8 @@ This repository contains IP address ranges for Brazil in MikroTik RouterScript (
 
 ## Statistics
 
-- **Total IP Ranges**: 24391
-- **Last Updated**: Mon 31 Aug 2026 03:42:27 PM -03
+- **Total IP Ranges**: 23957
+- **Last Updated**: Fri 04 Dec 2026 02:50:38 PM -03
 - **Format**: MikroTik RouterScript (.rsc)
 
 ## Files
@@ -44,4 +44,4 @@ add chain=forward src-address-list=IP2Location action=accept comment="Allow Braz
 
 ---
 
-*Generated automatically on Mon 31 Aug 2026 03:42:27 PM -03*
+*Generated automatically on Fri 04 Dec 2026 02:50:38 PM -03*
